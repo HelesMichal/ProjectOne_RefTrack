@@ -1,0 +1,24 @@
+
+=== CLASSIFICATION REPORT — Validation Set ===
+                      precision    recall  f1-score   support
+
+           Ball Left       1.00      1.00      1.00        22
+          Ball Right       1.00      1.00      1.00        18
+                Foul       1.00      1.00      1.00        77
+           Jump ball       0.95      1.00      0.97        18
+Shot-clock violation       1.00      1.00      1.00        34
+        Substitution       1.00      0.98      0.99        59
+
+            accuracy                           1.00       228
+           macro avg       0.99      1.00      0.99       228
+        weighted avg       1.00      1.00      1.00       228
+
+=== CONFUSION MATRIX (rows=Predicted, cols=True) ===
+                     Ball LeftBall Right      Foul Jump ballShot-clock violationSubstitution
+--------------------------------------------------------------------------------------------
+Ball Left                   22         0         0         0         0         0
+Ball Right                   0        18         0         0         0         0
+Foul                         0         0        77         0         0         0
+Jump ball                    0         0         0        18         0         1
+Shot-clock violation         0         0         0         0        34         0
+Substitution                 0         0         0         0         0        58

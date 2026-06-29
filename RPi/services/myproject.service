@@ -1,0 +1,18 @@
+[Unit]
+Description=ProjectOne Gradio app
+After=network.target boot_blink.service
+Wants=network.target
+
+[Service]
+# Stop the boot blink service (and let it clean up GPIO) before app.py starts
+ExecStartPre=-+/usr/bin/systemctl stop boot_blink.service
+ExecStart=/home/student/.venv/bin/python -u /home/student/2025-26-projectone-ctai-HelesMichal/RPi/app.py
+WorkingDirectory=/home/student/2025-26-projectone-ctai-HelesMichal/RPi
+StandardOutput=journal
+StandardError=journal
+Restart=always
+RestartSec=5
+User=student
+
+[Install]
+WantedBy=multi-user.target

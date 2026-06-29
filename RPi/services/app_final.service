@@ -1,0 +1,16 @@
+[Unit]
+Description=Live Game Control — standalone Gradio app (Tab 5)
+After=network.target boot_blink.service
+Wants=network.target
+
+[Service]
+ExecStartPre=-+/usr/bin/systemctl stop boot_blink.service
+ExecStart=/home/student/.venv/bin/python -u /home/student/2025-26-projectone-ctai-HelesMichal/RPi/app_final.py
+WorkingDirectory=/home/student/2025-26-projectone-ctai-HelesMichal/RPi
+StandardOutput=journal
+StandardError=journal
+Restart=always
+User=student
+
+[Install]
+WantedBy=multi-user.target

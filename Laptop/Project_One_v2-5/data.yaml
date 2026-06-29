@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Ball Left', 'Ball Right', 'Foul', 'Jump ball', 'Shot-clock Violation', 'Substitution']
+
+roboflow:
+  workspace: michals-workspace-wpprw
+  project: project_one_v2
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/michals-workspace-wpprw/project_one_v2/dataset/5

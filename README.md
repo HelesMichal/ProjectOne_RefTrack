@@ -5,7 +5,7 @@ Basketball Referee Gesture Recognition System
 
 **Sparring Partner:** Dominik Proksa
 
-**Project Summary in max 10 words:** Tracking referees' signals to make scorer's desk work more efficient
+**Project Summary in max 10 words:** Tracking referee gestures to make scorer's desk work more efficient
 
 ---
 
